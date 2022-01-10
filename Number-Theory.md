@@ -1,14 +1,15 @@
-### Elementary Number Theory for Integers in Rust (aka number-theory crate)
+### Elementary Number Theory for Integers in Rust
 
 
 ## Functionality
- - Primality for all integers
- 
+ - Primality 
+ - Modular exponentiation
+ - 
 
 ## Benchmarks
  All benchmarks are performed on i3-4005u, with 4GB memory, your performance will likely exceed the values below. 
- - Multiplication of 10k words
- - Primality check of all numbers in the interval 0;2^32   590s
+ - Multiplication of 10k words                                
+ - Primality check of all numbers in the interval 0;2^32      590s
  - Fast Primality check of M
 ## Algorithms
  -  Multiplication due to Karatsuba
@@ -18,4 +19,4 @@
  -  Fast_prime 
 
 ## Research
-
+ - 
