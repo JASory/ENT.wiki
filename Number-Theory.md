@@ -4,7 +4,7 @@
 ## Functionality
  - Primality 
  - Modular exponentiation
- - 
+ - Legendre symbol
 
 ## Benchmarks
  All benchmarks are performed on i3-4005u, with 4GB memory, your performance will likely exceed the values below. 
@@ -16,7 +16,9 @@
  -  Euclidean division due to Per Brinch Hansen
  -  Arbitrary-precision logarithm partly due to J.A Sory and Rust-language developers (fairly trivial)
  -  Fast primality in the interval  0;2^64 due to Forisek and Jancina with some adjustments by J.A Sory
- -  Fast_prime 
+ -  Probable prime due to Miller, Rabin and utilizing research by Damgard et al,  to optimize for accuracy bounds
 
 ## Research
- - 
+ - Primes: A Computational Perspective ; Pomerance, Carl  Crandall, Richard
+ - Multiple-Length Division: A Tour of the MineField; Per Brinch Hansen
+ - Average Case Error Estimates For the Strong Probable Prime Test; Damgard, Landrock, Pomerance
