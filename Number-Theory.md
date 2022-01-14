@@ -9,8 +9,8 @@
 ## Benchmarks
  All benchmarks are performed on i3-4005u, with 4GB memory, your performance will likely exceed the values below. 
  - Multiplication of 10k words                                
- - Primality check of all numbers in the interval 0;2^32      590s
- - Fast Primality check of M
+ - Primality check of all numbers in the interval 0;2^32     ,590s
+ - Probable Primality check of 2^86,243-1, this benchmark is not actually possible as Mersenne primes are hardcoded                               ,2276.46s
 ## Algorithms
  -  Multiplication due to Karatsuba
  -  Euclidean division due to Per Brinch Hansen
